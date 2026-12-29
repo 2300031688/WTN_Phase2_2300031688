@@ -1,0 +1,9 @@
+package com.vehicle.user;
+import org.springframework.stereotype.Service;
+@Service
+public class UserService {
+    private final UserRepository repo;
+    public UserService(UserRepository repo) { this.repo = repo; }
+    public User save(User u) { return repo.save(u); }
+    public User findByEmail(String email) { return repo.findByEmail(email).orElse(null); }
+}
