@@ -1,0 +1,14 @@
+com\example\studentmanagment\controller\DepartmentController.class
+com\example\studentmanagment\controller\StudentController.class
+com\example\studentmanagment\entity\Student.class
+com\example\studentmanagment\entity\Course.class
+com\example\studentmanagment\StudentManagmentApplication.class
+com\example\studentmanagment\exception\InvalidMarksException.class
+com\example\studentmanagment\exception\DuplicateStudentException.class
+com\example\studentmanagment\repository\StudentRepository.class
+com\example\studentmanagment\exception\GlobalExceptionHandler.class
+com\example\studentmanagment\exception\StudentNotFoundException.class
+com\example\studentmanagment\entity\Address.class
+com\example\studentmanagment\entity\Department.class
+com\example\studentmanagment\repository\DepartmentRepository.class
+com\example\studentmanagment\service\StudentService.class
