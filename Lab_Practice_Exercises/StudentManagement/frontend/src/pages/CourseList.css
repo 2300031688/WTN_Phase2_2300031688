@@ -1,0 +1,51 @@
+﻿.cl-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 36px 40px 70px;
+  animation: eduFadeUp 0.5s ease;
+}
+.cl-top h1 { font-size: 1.8rem; font-weight: 800; color: var(--edu-text); }
+.cl-top p { font-size: 0.86rem; color: var(--edu-text-muted); margin-bottom: 22px; }
+.cl-form {
+  background: var(--edu-surface);
+  border: 1px solid var(--edu-border);
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 24px;
+}
+.cl-form h2 { font-size: 1.05rem; color: var(--edu-text); margin-bottom: 14px; }
+.cl-form-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;
+}
+.cl-form label {
+  display: block; font-size: 0.74rem; font-weight: 700;
+  color: var(--edu-text-muted); margin-bottom: 5px; text-transform: uppercase;
+}
+.cl-form input {
+  width: 100%; padding: 10px 12px;
+  border: 1.5px solid var(--edu-border); border-radius: 10px;
+  background: var(--edu-surface-2); color: var(--edu-text); outline: none;
+}
+.cl-submit {
+  margin-top: 16px; padding: 11px 22px;
+  background: linear-gradient(135deg, var(--edu-primary), var(--edu-primary-dark));
+  color: #fff; border: none; border-radius: 11px;
+  font-weight: 700; cursor: pointer;
+}
+.cl-list { display: flex; flex-direction: column; gap: 12px; }
+.cl-card {
+  background: var(--edu-surface);
+  border: 1px solid var(--edu-border);
+  border-radius: 14px;
+  padding: 16px 20px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.cl-card strong { display: block; font-size: 0.95rem; color: var(--edu-text); }
+.cl-card span { font-size: 0.8rem; color: var(--edu-text-muted); }
+.cl-del {
+  background: rgba(244, 63, 94, 0.15); color: #fb7185;
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  padding: 7px 14px; border-radius: 9px;
+  font-weight: 700; font-size: 0.78rem; cursor: pointer;
+}
+.cl-empty { color: var(--edu-text-muted); text-align: center; padding: 40px; }
