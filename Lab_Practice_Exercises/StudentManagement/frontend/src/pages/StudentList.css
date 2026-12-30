@@ -1,0 +1,72 @@
+﻿.sl-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 36px 40px 70px;
+  animation: eduFadeUp 0.5s ease;
+}
+.sl-top {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 14px; margin-bottom: 24px;
+}
+.sl-top h1 { font-size: 1.8rem; font-weight: 800; color: var(--edu-text); }
+.sl-top p { font-size: 0.86rem; color: var(--edu-text-muted); }
+.sl-top-actions { display: flex; gap: 10px; align-items: center; }
+.sl-search {
+  padding: 10px 16px; border-radius: 11px;
+  border: 1.5px solid var(--edu-border);
+  background: var(--edu-surface);
+  color: var(--edu-text);
+  font-size: 0.88rem; width: 250px; outline: none;
+}
+.sl-search:focus { border-color: var(--edu-primary); }
+.sl-add-btn {
+  background: linear-gradient(135deg, var(--edu-primary), var(--edu-primary-dark));
+  color: #fff; padding: 11px 20px; border-radius: 11px;
+  font-weight: 700; font-size: 0.86rem;
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
+}
+.sl-table-wrap {
+  background: var(--edu-surface);
+  border: 1px solid var(--edu-border);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.sl-table { width: 100%; border-collapse: collapse; }
+.sl-table th {
+  text-align: left; padding: 14px 18px;
+  background: var(--edu-surface-2);
+  font-size: 0.74rem; font-weight: 800;
+  color: var(--edu-text-muted);
+  text-transform: uppercase; letter-spacing: 0.4px;
+  border-bottom: 1px solid var(--edu-border);
+}
+.sl-table td {
+  padding: 14px 18px; font-size: 0.88rem;
+  color: var(--edu-text);
+  border-bottom: 1px solid var(--edu-border);
+}
+.sl-table tr:hover td { background: rgba(255, 255, 255, 0.02); }
+.sl-dept {
+  background: rgba(99, 102, 241, 0.18);
+  color: #a5b4fc;
+  padding: 4px 10px; border-radius: 8px;
+  font-size: 0.74rem; font-weight: 700;
+}
+.sl-marks { color: #2dd4bf; font-weight: 800; }
+.sl-actions { display: flex; gap: 8px; }
+.sl-edit {
+  background: rgba(245, 158, 11, 0.15); color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  padding: 6px 12px; border-radius: 8px;
+  font-weight: 700; font-size: 0.76rem; cursor: pointer;
+}
+.sl-del {
+  background: rgba(244, 63, 94, 0.15); color: #fb7185;
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  padding: 6px 12px; border-radius: 8px;
+  font-weight: 700; font-size: 0.76rem; cursor: pointer;
+}
+.sl-del:hover { background: var(--edu-danger); color: #fff; }
+.sl-empty, .sl-loading {
+  text-align: center; padding: 60px 20px; color: var(--edu-text-muted);
+}
