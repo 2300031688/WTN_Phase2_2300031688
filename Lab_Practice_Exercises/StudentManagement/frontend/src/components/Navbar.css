@@ -1,0 +1,98 @@
+﻿.navbar-modern {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  height: 74px;
+  background: rgba(10, 10, 14, 0.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--edu-border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand-logo { display: flex; align-items: center; gap: 10px; }
+
+.brand-icon {
+  width: 40px; height: 40px; border-radius: 12px;
+  background: linear-gradient(135deg, var(--edu-primary), var(--edu-secondary));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.15rem;
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+
+.brand-text { font-size: 1.25rem; font-weight: 800; color: #f4f4f7; }
+.brand-dot { color: #818cf8; }
+
+.navbar-center { display: flex; gap: 10px; }
+
+.nav-link {
+  padding: 9px 18px;
+  border-radius: 11px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--edu-text-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+}
+.nav-link:hover { color: #f4f4f7; background: var(--edu-surface-2); }
+.nav-link.active {
+  background: var(--edu-primary);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(99, 102, 241, 0.4);
+}
+
+.navbar-right { display: flex; align-items: center; gap: 12px; }
+
+.user-pill {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--edu-surface-2);
+  padding: 5px 14px 5px 5px;
+  border-radius: 40px;
+  border: 1px solid var(--edu-border);
+}
+
+.user-avatar {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--edu-primary), var(--edu-secondary));
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.85rem;
+}
+
+.user-email {
+  font-size: 0.82rem; font-weight: 600;
+  color: #d4d4de;
+  max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+.btn-logout-modern {
+  background: rgba(244, 63, 94, 0.12);
+  color: #fb7185;
+  border: 1px solid rgba(244, 63, 94, 0.35);
+  padding: 9px 18px;
+  border-radius: 11px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-logout-modern:hover { background: var(--edu-danger); color: #fff; }
+
+a.user-pill { text-decoration: none; transition: all 0.2s; }
+a.user-pill:hover {
+  border-color: rgba(129, 140, 248, 0.5);
+  background: rgba(99, 102, 241, 0.18);
+  transform: translateY(-1px);
+}
+
+.user-avatar-img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(129, 140, 248, 0.55);
+  flex-shrink: 0;
+}
