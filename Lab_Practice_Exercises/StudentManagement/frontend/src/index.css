@@ -1,0 +1,132 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --edu-bg: #050507;
+  --edu-surface: #0d0d12;
+  --edu-surface-2: #15151d;
+  --edu-border: rgba(255, 255, 255, 0.08);
+  --edu-text: #f4f4f7;
+  --edu-text-muted: #8b8b9c;
+  --edu-primary: #6366f1;
+  --edu-primary-dark: #4f46e5;
+  --edu-secondary: #0ea5e9;
+  --edu-accent: #14b8a6;
+  --edu-danger: #f43f5e;
+  --edu-success: #22c55e;
+  --edu-warning: #f59e0b;
+  --edu-radius: 16px;
+  --edu-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+  --edu-font: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--edu-font);
+  background: var(--edu-bg);
+  color: var(--edu-text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(600px circle at 10% 0%, rgba(99, 102, 241, 0.15), transparent 50%),
+    radial-gradient(600px circle at 95% 10%, rgba(14, 165, 233, 0.10), transparent 50%),
+    radial-gradient(500px circle at 50% 100%, rgba(20, 184, 166, 0.08), transparent 50%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+a { text-decoration: none; color: inherit; }
+button, input, select, textarea { font-family: var(--edu-font); }
+
+::-webkit-scrollbar { width: 9px; }
+::-webkit-scrollbar-track { background: #0a0a0f; }
+::-webkit-scrollbar-thumb { background: #262633; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #3a3a4d; }
+
+@keyframes eduFadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes eduFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes eduPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.4); }
+  50% { box-shadow: 0 0 0 10px rgba(99, 102, 241, 0); }
+}
+
+/* Fix white/blue inputs in dark theme (incl. autofill) */
+input,
+select,
+textarea {
+  background-color: var(--edu-surface-2) !important;
+  color: var(--edu-text) !important;
+  border-color: var(--edu-border) !important;
+  caret-color: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  background-color: var(--edu-surface-2) !important;
+  color: #ffffff !important;
+  border-color: var(--edu-primary) !important;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2) !important;
+  outline: none !important;
+}
+
+/* Chrome / Edge autofill */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: var(--edu-text) !important;
+  -webkit-box-shadow: 0 0 0px 1000px var(--edu-surface-2) inset !important;
+  box-shadow: 0 0 0px 1000px var(--edu-surface-2) inset !important;
+  transition: background-color 9999s ease-in-out 0s;
+  border-color: var(--edu-border) !important;
+}
+
+/* Fix white/blue inputs in dark theme (including Chrome autofill) */
+input,
+select,
+textarea {
+  background-color: var(--edu-surface-2) !important;
+  color: var(--edu-text) !important;
+  border-color: var(--edu-border) !important;
+  caret-color: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  background-color: var(--edu-surface-2) !important;
+  color: #ffffff !important;
+  border-color: var(--edu-primary) !important;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2) !important;
+  outline: none !important;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: var(--edu-text) !important;
+  -webkit-box-shadow: 0 0 0px 1000px var(--edu-surface-2) inset !important;
+  box-shadow: 0 0 0px 1000px var(--edu-surface-2) inset !important;
+  transition: background-color 9999s ease-in-out 0s;
+  border-color: var(--edu-border) !important;
+}
