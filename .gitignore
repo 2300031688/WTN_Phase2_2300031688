@@ -3,8 +3,6 @@ dist/
 .vite/
 target/
 *.log
-backend/data/
 *.mv.db
 *.trace.db
-
-# updated 2026-12-29T23:34:09
+data/
